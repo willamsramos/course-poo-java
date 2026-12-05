@@ -10,6 +10,7 @@ public class Program {
             (8010, 0.0, "Alex Brown",
                     500.00);
 
+    System.out.println(contaEmpresarial.getLimiteDeEmprestimo());
 
 
   }
