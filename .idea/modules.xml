@@ -2,11 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-<<<<<<< HEAD
-      <module fileurl="file://$PROJECT_DIR$/course-poo-java.iml" filepath="$PROJECT_DIR$/course-poo-java.iml" />
-=======
       <module fileurl="file://$PROJECT_DIR$/heranca-java.iml" filepath="$PROJECT_DIR$/heranca-java.iml" />
->>>>>>> 838d3aa (Herança java)
     </modules>
   </component>
 </project>
